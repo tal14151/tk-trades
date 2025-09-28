@@ -1,0 +1,13 @@
+
+/* theme-solid.css — makes the entire page use a single, clean background */
+:root {
+  --solid-bg: #0e1624;  /* choose your solid tone here */
+  --card-bg: #111c2f;
+  --card-border: rgba(180, 220, 255, 0.16);
+}
+
+body { background: var(--solid-bg) !important; }
+.section { background: transparent !important; }
+.section.alt { background: transparent !important; }
+.nav { background: rgba(7, 12, 22, 0.85) !important; }
+.footer { background: transparent !important; }

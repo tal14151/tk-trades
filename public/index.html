@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TK-Trades — Nasdaq Futures</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles (keep order) -->
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="restore-layout.css" />
+  <link rel="stylesheet" href="theme-colors-safe.css" />
+  <link rel="stylesheet" href="theme-solid.css" />
+  <link rel="stylesheet" href="boxes.css" />
+  <link rel="stylesheet" href="cert-size-override.css" />
+
+  <!-- Small, scoped tweak: center emojis only (icons) -->
+  <style>
+    .feature .icon { display: block; text-align: center; }
+  </style>
+</head>
+<body>
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <img src="logo.png" alt="TK-Trades" class="logo-img" />
+        <strong>TK-Trades</strong>
+      </a>
+      <button id="menuBtn" class="menu-btn" aria-label="Open menu">☰</button>
+      <nav id="navMenu" class="navlinks">
+        <a href="#about">About</a>
+        <a href="#offer">What You Get</a>
+        <a href="#certs">Student Success</a>
+        <a href="#contact" id="getStartedTop" class="btn btn-outline">Get Funded</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <h1>Professional Nasdaq Futures</h1>
+        <p class="sub">I’ve been in the markets for 5 years and focused on Nasdaq futures for the last 2 years. I keep things simple: discipline, transparency, and consistent execution.</p>
+        <div class="cta">
+          <button id="getStarted" class="btn btn-primary">Get Funded</button>
+          <a href="#about" class="btn btn-ghost">Learn more</a>
+        </div>
+        <ul class="bullets">
+          <li>Clear, straightforward communication</li>
+          <li>Professional process & risk management</li>
+          <li>Realistic expectations — no hype</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-box">
+          <div class="center">
+            <h2>About Me</h2>
+            <p class="muted" style="max-width:820px;margin:0 auto;">
+              I trade the markets since 2020 and specialize in <b>Nasdaq futures</b> for the last two years.
+              I work with a <b>risk‑first, rules‑based process</b> and clear communication — the focus is on
+              <b>consistency, accountability and results</b> rather than hype.
+            </p>
+          </div>
+          <div class="features">
+            <div class="feature"><div class="icon">📈</div><h3>Results‑Driven Process</h3><p>A structured routine, detailed trade plans and disciplined execution designed to deliver repeatable outcomes.</p></div>
+            <div class="feature"><div class="icon">🧭</div><h3>Evaluation & Growth</h3><p>Guidance aligned with funded evaluations and responsible scaling so you can progress with confidence.</p></div>
+            <div class="feature"><div class="icon">🤝</div><h3>Transparent Partnership</h3><p>Straightforward expectations, weekly check‑ins and full transparency — you always know what we’re doing and why.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT YOU GET -->
+    <section id="offer" class="section">
+      <div class="container">
+        <div class="section-box">
+          <h2 class="center">What You Get</h2>
+          <p class="muted center">When you work with me, you’re not just getting knowledge — you’re getting a proven path to becoming a consistent, funded trader.</p>
+          <div class="features">
+            <div class="feature"><div class="icon">🚀</div><h3>Step-by-Step Roadmap</h3><p>A clear, structured plan that takes you from evaluation to funded trader — no guesswork, just tested methods.</p></div>
+            <div class="feature"><div class="icon">📊</div><h3>Data-Backed Insights</h3><p>Practical strategies built on real Nasdaq futures experience, risk management, and precision execution.</p></div>
+            <div class="feature"><div class="icon">💡</div><h3>Clarity & Confidence</h3><p>Trade without hesitation: I’ll show you how to recognize high-probability setups and stick to rules that work.</p></div>
+            <!-- Ongoing Support removed per request -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section id="certs" class="section">
+      <div class="container">
+        <h2 class="center">Students who passed funded evaluations</h2>
+        <div class="fade-carousel">
+          <div class="fade-track cert-max"></div>
+          <div class="fade-dots" aria-label="Carousel pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT CTA -->
+    <section id="contact" class="section">
+      <div class="container center">
+        <h2>YOU'RE ONLY ONE STEP FROM SUCCESS</h2>
+        <p class="muted">Be part of the 1% who turn trading into real profits.</p>
+        <button id="getStartedBottom" class="btn btn-primary">Get Funded</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container space row">
+      <div>© <span id="year"></span> TK-Trades</div>
+      <div class="smalllinks">
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div id="modal" class="modal hidden" aria-hidden="true" role="dialog">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="document">
+      <button class="modal-close" data-close aria-label="Close">&times;</button>
+      <h3 class="modal-title">Get Funded</h3>
+      <p class="muted">Fill in your details and I’ll get back to you.</p>
+      <form id="leadForm" class="form">
+        <label><span>Full name</span><input type="text" name="fullName" required placeholder="Your full name" /></label>
+        <label><span>Email</span><input type="email" name="email" required placeholder="you@example.com" /></label>
+        <label><span>Country</span>
+          <select name="country" required>
+            <option value="">Select a country</option>
+            <option>Israel</option><option>United States</option><option>United Kingdom</option>
+            <option>Canada</option><option>Australia</option><option>Germany</option>
+            <option>France</option><option>Italy</option><option>Spain</option><option>Other</option>
+          </select>
+        </label>
+        <button class="btn btn-primary" type="submit" id="submitBtn">Send</button>
+        <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
